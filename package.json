@@ -1,0 +1,24 @@
+{
+  "name": "sui-agents-topup",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "module": "src/index.ts",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch run src/index.ts",
+    "test": "bun test --timeout 20000",
+    "test:e2e": "MAINNET_E2E=1 bun test tests/integration --timeout 120000",
+    "encrypt-seed": "bun run scripts/encrypt-seed.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mysten/sui": "^2.16.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
